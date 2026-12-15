@@ -1,4 +1,4 @@
-# Island Colony v0.30
+# Island Colony v0.31
 
 Play: https://ssseyon.github.io/island-colony-play/
 
